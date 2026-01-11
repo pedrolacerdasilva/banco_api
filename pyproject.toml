@@ -1,0 +1,17 @@
+[project]
+name = "banco-api"
+version = "1.0.0"
+description = "API Bancária Assíncrona com FastAPI"
+authors = [{ name="Pedro" }]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "aiosqlite",
+    "python-jose",
+    "passlib[bcrypt]",
+    "alembic"
+]
+
+[tool.uvicorn]
+factory = false
